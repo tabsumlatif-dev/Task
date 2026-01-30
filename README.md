@@ -264,17 +264,6 @@ lib/
 - **Bloc vs Provider**: Chose Bloc for better testability and state management patterns.
 - **Dio vs http**: Chose Dio for interceptors and better error handling.
 
-## 🚧 Future Enhancements
-
-- [ ] Search/filter functionality
-- [ ] Task categories/tags
-- [ ] Due dates and reminders
-- [ ] Task sharing
-- [ ] Biometric authentication
-- [ ] Push notifications
-- [ ] Analytics integration
-- [ ] Performance monitoring
-
 ## 📝 API Documentation
 
 This app uses the DummyJSON API:
@@ -284,20 +273,3 @@ This app uses the DummyJSON API:
 ### Example Credentials
 - Username: `kminchelle`
 - Password: `0lelplR`
-
-## 🤝 Contributing
-
-This is a technical assessment project. For production use, consider:
-- Adding more comprehensive error handling
-- Implementing retry mechanisms
-- Adding analytics
-- Performance optimization
-- Accessibility improvements
-
-## 📄 License
-
-This project is created for technical assessment purposes.
-
----
-
-**Built with ❤️ using Flutter and Clean Architecture**
